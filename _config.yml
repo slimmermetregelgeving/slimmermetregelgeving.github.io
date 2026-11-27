@@ -41,6 +41,7 @@ plugins:
   - jekyll-feed
   - jekyll-remote-theme
   - jekyll-include-cache
+  - jekyll-redirect-from
 
 category_archive:
   type: jekyll-archives
@@ -52,7 +53,7 @@ defaults:
       path: ""
       type: posts
     values:
-      permalink: /:year/:month/:day/:title
+      permalink: /:title/
       layout: post
       author_profile: false
       read_time: true

@@ -1,4 +1,5 @@
 ---
+slug: wetten-en-algoritmen-ingewikkeld-welnee
 title:  "Wetten en algoritmen ingewikkeld? Welnee!"
 date:   2026-04-17
 author: Slimmer
