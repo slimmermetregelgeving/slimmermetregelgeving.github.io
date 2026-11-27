@@ -1,0 +1,70 @@
+# Bouwt de Jekyll-site en publiceert hem op GitHub Pages.
+# - Pull request: alleen bouwen (controle dat een nieuw artikel de site niet breekt)
+# - Push naar main: bouwen + publiceren
+# Vereist eenmalig: Settings → Pages → Build and deployment → Source: "GitHub Actions".
+name: Site bouwen en publiceren
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # Markdown mag ruwe HTML bevatten; die belandt ongefilterd in de pagina.
+      # Blokkeer scripts, event-handlers en javascript:-links in de content.
+      - name: Content-check (geen scripts in artikelen)
+        run: |
+          if grep -rniE '<script|<form|\son[a-z]+\s*=|javascript:' _posts _pages _drafts 2>/dev/null; then
+            echo "::error::Scripts, formulieren, on*-attributen of javascript:-links zijn niet toegestaan in artikelen en pagina's."
+            exit 1
+          fi
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          # leest .ruby-version
+          bundler-cache: true
+
+      - id: pages
+        uses: actions/configure-pages@v5
+
+      - name: Jekyll build
+        env:
+          JEKYLL_ENV: production
+          JEKYLL_GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PAGES_REPO_NWO: ${{ github.repository }}
+        run: |
+          # url uit de Pages-instellingen, zodat redirects/canonical links naar het
+          # adres wijzen waar de site echt draait (github.io nu, eigen domein later)
+          echo "url: \"${{ steps.pages.outputs.origin }}\"" > _config.ci.yml
+          bundle exec jekyll build \
+            --config _config.yml,_config.ci.yml \
+            --baseurl "${{ steps.pages.outputs.base_path }}"
+
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name != 'pull_request'
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
