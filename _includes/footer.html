@@ -1,0 +1,45 @@
+{%- comment -%}
+  Vervangt de footer van minimal-mistakes. Opbouw gelijk aan de WordPress-site:
+  logo + korte omschrijving | thema's met aantallen | recente berichten | handige links,
+  met daaronder de Creative Commons-licentie. Thema's en links: _data/navigation.yml.
+{%- endcomment -%}
+<div class="smr-footer">
+  <div class="smr-footer__col">
+    <a href="{{ '/' | relative_url }}"><img class="smr-footer__logo" src="{{ '/assets/images/2019-06-smr-small-1b.png' | relative_url }}" alt="{{ site.title }}"></a>
+    <p>Slimmer met Regelgeving is een burgerinitiatief om kennis en kunde van regels, rechtstaat en technologie aan elkaar te verbinden. Om wet- en regelgeving beter toegankelijk, begrijpelijk en toepasbaar te maken.</p>
+    <p><a href="https://www.linkedin.com/company/28610501/" rel="noopener noreferrer"><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i> LinkedIn</a></p>
+  </div>
+
+  <div class="smr-footer__col">
+    <h4>Thema's</h4>
+    <ul class="smr-footer__themes">
+      {%- for theme in site.data.navigation.footer_themes %}
+      {%- assign key = theme.title | downcase %}
+      <li><a href="{{ theme.url | relative_url }}"><span>{{ theme.title }}</span> <span class="smr-footer__count">{{ site.categories[key].size | default: 0 }}</span></a></li>
+      {%- endfor %}
+    </ul>
+  </div>
+
+  <div class="smr-footer__col">
+    <h4>Recente berichten</h4>
+    <ul>
+      {%- for post in site.posts limit: 5 %}
+      <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+      {%- endfor %}
+    </ul>
+  </div>
+
+  <div class="smr-footer__col">
+    <h4>Handige links</h4>
+    <ul>
+      {%- for link in site.data.navigation.footer_links %}
+      <li><a href="{{ link.url | relative_url }}">{{ link.title }}</a></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</div>
+
+<div class="smr-footer__license">
+  <a rel="license" href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl"><img alt="Creative Commons-licentie" src="{{ '/assets/images/cc-by-nc-4.0-88x31.png' | relative_url }}" width="88" height="31"></a>
+  <p>&copy; {{ site.time | date: '%Y' }} {{ site.title }} · Dit werk valt onder een <a rel="license" href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl">Creative Commons Naamsvermelding-NietCommercieel 4.0 Internationaal-licentie</a>.</p>
+</div>

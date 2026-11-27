@@ -55,3 +55,167 @@ a.site-title {
     }
   }
 }
+
+/* --- Uitklapmenu's in de masthead (zie _includes/masthead.html) --- */
+.greedy-nav .visible-links {
+  overflow: visible; // anders valt het submenu weg
+}
+
+.masthead__menu-item--has-children {
+  position: relative;
+
+  > a::after {
+    content: "";
+    display: inline-block;
+    margin-left: 0.35em;
+    vertical-align: middle;
+    border-left: 0.3em solid transparent;
+    border-right: 0.3em solid transparent;
+    border-top: 0.35em solid currentColor;
+  }
+}
+
+.masthead__submenu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.visible-links .masthead__submenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 30;
+  min-width: 14em;
+  padding: 0.5em 0;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+  li {
+    display: block;
+  }
+
+  a {
+    display: block;
+    margin: 0;
+    padding: 0.4em 1em;
+    white-space: nowrap;
+    font-size: 0.9em;
+
+    &::before {
+      display: none; // geen onderstreep-animatie van het thema
+    }
+
+    &:hover,
+    &:focus {
+      background: #f0f4f8;
+    }
+  }
+}
+
+.visible-links .masthead__menu-item--has-children:hover > .masthead__submenu,
+.visible-links .masthead__menu-item--has-children:focus-within > .masthead__submenu {
+  display: block;
+}
+
+/* Mobiel: het thema verplaatst items naar .hidden-links; submenu dan ingesprongen tonen */
+.hidden-links .masthead__submenu {
+  display: block;
+  padding-left: 1em;
+
+  a {
+    padding-top: 0.25em;
+    padding-bottom: 0.25em;
+    font-size: 0.85em;
+  }
+}
+
+.hidden-links .masthead__menu-item--has-children > a::after {
+  display: none;
+}
+
+/* --- Footer (zie _includes/footer.html) --- */
+.page__footer {
+  background-color: #111111;
+  color: rgba(255, 255, 255, 0.8);
+
+  footer {
+    max-width: 1280px;
+  }
+
+  a {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+
+    &:hover {
+      color: #ffffff;
+    }
+  }
+}
+
+.smr-footer {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2em;
+  padding-top: 1em;
+  font-size: 0.85em;
+
+  @media (min-width: 48em) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (min-width: 64em) {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  h4 {
+    margin-top: 0;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  li {
+    padding: 0.45em 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  }
+}
+
+.smr-footer__logo {
+  width: 180px;
+}
+
+.smr-footer__themes a {
+  display: flex;
+  justify-content: space-between;
+}
+
+.smr-footer__count {
+  min-width: 2em;
+  padding: 0 0.5em;
+  text-align: center;
+  border-radius: 3px;
+  background: #009cff;
+  color: #ffffff;
+}
+
+.smr-footer__license {
+  margin-top: 2em;
+  padding-top: 1em;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  text-align: center;
+  font-size: 0.75em;
+
+  p {
+    margin: 0.5em 0 0;
+  }
+}
