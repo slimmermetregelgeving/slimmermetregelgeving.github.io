@@ -1,0 +1,26 @@
+{%- comment -%}
+  Contactformulier via Formspree. Vervang FORMSPREE_ID door de ID van het
+  Formspree-formulier (https://formspree.io/f/<ID>).
+  Velden gelijk aan het oude WordPress-formulier (Contact Form 7).
+{%- endcomment -%}
+<form class="contact-form" action="https://formspree.io/f/FORMSPREE_ID" method="POST" accept-charset="UTF-8">
+  <p>
+    <label for="contact-naam">Naam (verplicht)</label>
+    <input type="text" id="contact-naam" name="name" required maxlength="200" autocomplete="name">
+  </p>
+  <p>
+    <label for="contact-email">E-mail (verplicht)</label>
+    <input type="email" id="contact-email" name="email" required maxlength="200" autocomplete="email">
+  </p>
+  <p>
+    <label for="contact-onderwerp">Onderwerp</label>
+    <input type="text" id="contact-onderwerp" name="_subject" maxlength="200">
+  </p>
+  <p>
+    <label for="contact-bericht">Bericht</label>
+    <textarea id="contact-bericht" name="message" rows="10" maxlength="5000"></textarea>
+  </p>
+  <!-- honeypot tegen spambots: echte bezoekers zien dit veld niet -->
+  <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+  <p><button type="submit" class="btn btn--primary">Verstuur</button></p>
+</form>
