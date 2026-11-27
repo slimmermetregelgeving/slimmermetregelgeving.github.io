@@ -25,4 +25,4 @@ Zij constateert:
 
 Het onderzoek past bij Slimmer met regelgeving omdat in het borgen van publieke waarden van de rechtsstaat een belangrijke rol is weggelegd voor wet- en regelgeving. En omdat technologie hierin naast uitdagingen, juist ook kansen biedt.
 
- [Opwaarderen. Borgen van publieke waarden in de digitale samenleving. Rathenau Instituut \[2017\]](http://www.architolk.nl/wpslimmer/wp-content/uploads/2018/06/Opwaarderen_FINAL.pdf)
+ [Opwaarderen. Borgen van publieke waarden in de digitale samenleving. Rathenau Instituut \[2017\]](/assets/images/2018-06-Opwaarderen_FINAL.pdf)

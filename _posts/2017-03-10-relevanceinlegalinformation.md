@@ -17,4 +17,4 @@ Er is ongelooflijk veel regelgeving. Bepalen welke regelgeving voor jou relevant
 Dit artikel laat zien dat voor juridische teksten veel meer vormen van relevantiebepaling mogelijk zijn, en dat pas als je al deze vormen meeneemt, je tot de echte relevante kern komt. Daarmee geeft dit artikel een goede basis voor het verbeteren van zoek engines die worden gebruikt bij het doorzoeken van juridische teksten.
 
  [**On the Concept of Relevance in Legal Information Retrieval.**  
-Marc van Opijnen, Christina Santons \[04-03-2017\]](http://www.architolk.nl/wpslimmer/wp-content/uploads/2018/06/10.1007-s10506-017-9195-8.pdf)
+Marc van Opijnen, Christina Santons \[04-03-2017\]](/assets/images/2018-06-10.1007-s10506-017-9195-8.pdf)

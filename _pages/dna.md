@@ -100,7 +100,7 @@ In Nederland leven we in de gelukkige omstandigheid dat kennistype A in machine-
 
 Met de Decompositie Navigatie Architectuur (DNA) maken we de verbinding tussen de domeinkennis en de juridische bronnen waar deze domeinkennis uit afkomstig is. Daarvoor kent het DNA de elementen “juridische bron” en “bepaling”. Een bepaling is een stukje tekst uit de juridische bron. Dit kan een enkel woord zijn, maar vaak is het een zin of enkele zinnetjes. Een juridische bron kan elke denkbare juridische bron zijn: een wet, lagere regelgeving, lokale regelgeving, jurisprudentie, een beleidsregel, etc.
 
-![](http://www.architolk.nl/wpslimmer/wp-content/uploads/2018/06/image-3.png)
+![](/assets/images/2018-06-image-3.png)
 
 Een jurist doet specifieke domeinkennis op door het lezen van juridische teksten, waarbij hij kennistype B en C gebruikt om de teksten op de juiste wijze te doorgronden. Met andere woorden: we zijn in staat om domeinkennis te formaliseren indien we:
 
@@ -205,7 +205,7 @@ Merk op dat bij de definitie van doel, doelgroep en voorwaarde vaak gebruik word
 
 ###### Model (identificatie)
 
-![](http://www.architolk.nl/wpslimmer/wp-content/uploads/2018/06/image-13.png)
+![](/assets/images/2018-06-image-13.png)
 
 ### Model van de regelgeving – definitie
 
@@ -221,7 +221,7 @@ In het geval van een gesloten norm kan de definitie, en zelfs de specificatie, v
 
 ###### Model (definitie)
 
-![](http://www.architolk.nl/wpslimmer/wp-content/uploads/2018/06/image-14.png)
+![](/assets/images/2018-06-image-14.png)
 
 ### Model van de regelgeving – specificatie
 
@@ -244,7 +244,7 @@ Een bewijslast bestaat uit informatieconcepten: aanduidingen voor “brokjes” 
 
 ###### Model (specificatie)
 
-![](http://www.architolk.nl/wpslimmer/wp-content/uploads/2018/06/image-15.png)
+![](/assets/images/2018-06-image-15.png)
 
 ### Van DNA naar de dialoog
 
@@ -272,7 +272,7 @@ Voorbeeld: in een uitspraak wordt in het feitenrelaas gesproken over: "Eiser hee
 
 Om relevante juridische teksten toegankelijk te maken voor de gebruiker, zullen we een “profiel” moeten kunnen opbouwen waarmee we de link kunnen leggen tussen de gebruiker en de specifieke gevalscategorie die voor hem van toepassing zijn. Net als de gevalscategorie, kent dit profiel ook zowel een “wie”, een “wat” en een “hoe”. Het is geen persoonsprofiel, maar een gebeurtenisprofiel: het profiel van de gebeurtenis waarvoor de betrokkene op zoek is naar relevante juridische teksten.
 
-![](http://www.architolk.nl/wpslimmer/wp-content/uploads/2018/06/image-16.png)
+![](/assets/images/2018-06-image-16.png)
 
 Het gebeurtenisprofiel omvat de aanleiding, de situatie en de behoefte van de gebruiker. Om tot het gebeurtenisprofiel te komen is het belangrijk om dicht bij de taal van de gebruiker te blijven: wat er in zijn leven en in de samenleving gebeurt. Onderdeel van de matching is het verbinden van de termen uit deze taal, aan de gevonden bepalingen in de wet- en regelgeving. Bijvoorbeeld: de matching van “bouwen van een schuurtje” met “bouwen van een bijbehorend bouwwerk”.
 
@@ -318,7 +318,7 @@ Met het informatieconcept is duidelijk welke informatie vanuit de wet- en regelg
 
 ### De Decompositie Navigatie Architectuur
 
-![](http://www.architolk.nl/wpslimmer/wp-content/uploads/2018/06/image-17.png)
+![](/assets/images/2018-06-image-17.png)
 
 ###### Bronnen
 
